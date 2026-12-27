@@ -8,18 +8,18 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_PATH = BASE_DIR / "Data/datasets/brazilian-malware/1Half.csv"
 
 # Random forest hyperparameters
-N_ESTIMATORS = 1000
+N_ESTIMATORS = 1000 #number of trees
 MAX_FEATURES = "sqrt"
 BOOTSTRAP = True
 OOB_SCORE = True
 N_JOBS = -1
-SEED = 22
+SEED = 22 # control RNG
 
 # Optional regularization hyperparameters
-MAX_DEPTH = None
+MAX_DEPTH = None 
 MIN_SAMPLES_LEAF = 10
 CCP_ALPHA = 0.0
-MIN_IMPURITY_DECREASE = 0.0
+MIN_IMPURITY_DECREASE = 0.0 # this and max depth may cause overfitting if too low
 
 THRESHOLD = .3 # used for 'voting threshold' 
         #Should decrease false negatives at the cost of false positives, which for malware makes sense
