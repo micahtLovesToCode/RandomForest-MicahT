@@ -1,6 +1,4 @@
-This is my github repo
-
-This project uses a Random Forest classifier to distinguish between malicious and benign software. It uses the the Brazilian Malware Dataset from this repo: https://github.com/fabriciojoc/ml-cybersecuritiy-course
+This code uses a Random Forest classifier to distinguish between malicious and benign software. It uses the the Brazilian Malware Dataset from this repo: https://github.com/fabriciojoc/ml-cybersecuritiy-course
 
 This program is modular; hyperparameters are clearly labeled and many of the functions have customizable parameters. Threshold and Seed are user input, making it easy to compare performance for different values
 
